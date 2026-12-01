@@ -293,9 +293,6 @@
 <section class="section" id="pixel-level-understanding">
   <div class="container is-max-desktop content">
     <h2 class="title is-3">Pixel-level Understanding</h2>
-    <p class="has-text-justified">
-      Companion findings from our joint poster on <a href="https://www.nature.com/articles/s41598-025-34141-w">Pixel-level understanding of a world in motion within a neural encoding framework</a> (DOI: <code>10.1038/s41598-025-34141-w</code>), evaluating dense pixel-level models across visual cortex ROIs (V1–V4, LOC, EBA, FFA, STS, and PPA)[cite: 3, 5, 6]:
-    </p>
 
     <div class="columns is-centered">
       <div class="column content">
@@ -303,7 +300,10 @@
           <img src="./static/images/Picture1.png" alt="Optical flow regression scores across visual ROIs" class="interpolation-image">
         </figure>
         <p class="has-text-justified">
-          <strong>Insight:</strong> Convolutional optical flow models (<code>FlowNetC</code> and <code>FlowNetS</code>) achieve higher regression scores than <code>FlowFormer</code> across early and mid-level visual areas (V1–V4, LOC, and EBA), with statistically significant differences across several ROIs[cite: 3].
+          <strong>Optical flow estimation models variants; FlowNet-S: FlowNet Simple, FlowNet-C: FlowNet Correlation, FlowFormer.</strong> 
+          Regression scores as Pearson’s correlation coefficient for the nine regions of interest in the visual regions from the Mini-Algonauts dataset.
+          Statistical significance is shown on top of the bar pairs as ‘ns’ not significant, ‘*,**,***’ significant with p-values < 0.05, 0.01, 0.001, resp.
+          It shows that CNN-based FlowNet outperforms the transformer-based FlowFormer. 
         </p>
       </div>
     </div>
@@ -316,7 +316,10 @@
           <img src="./static/images/Picture2.png" alt="Depth Anything model variants across visual ROIs" class="interpolation-image">
         </figure>
         <p class="has-text-justified">
-          <strong>Insight:</strong> Across <code>Depth Anything-S</code>, <code>Depth Anything-B</code>, and <code>Depth Anything-L</code>, encoding performance remains closely comparable across model scales, reaching its highest levels in higher-level regions such as EBA and LOC[cite: 6].
+          <strong>Depth estimation models variants; DepthAnything small, base and large.</strong> 
+          Regression scores as Pearson’s correlation coefficient for the nine regions of interest in the visual regions from the Mini-Algonauts dataset. 
+          Statistical significance is shown on top of the bar pairs as ‘ns’ not significant, ‘*,**,***’ significant with p-values < 0.05, 0.01, 0.001, resp.
+          It shows that encoding performance remains closely comparable across model scales.
         </p>
       </div>
     </div>
@@ -329,31 +332,34 @@
           <img src="./static/images/Picture3.png" alt="PSPNet backbone variants across visual ROIs" class="interpolation-image">
         </figure>
         <p class="has-text-justified">
-          <strong>Insight:</strong> Semantic segmentation models with <code>PSPNet-ResNet18</code>, <code>PSPNet-ResNet50</code>, and <code>PSPNet-ResNet101</code> backbones show consistent regression scores across most visual ROIs, with localized differences in V2/V3[cite: 5].
+          <strong>Semantic segmentation models variants; PSPNet34 with dilated ResNet-50, ResNet-101 and ResNet-18.</strong>
+          Regression scores as Pearson’s correlation coefficient for the nine regions of interest in the visual regions from the Mini-Algonauts dataset.
+          Statistical significance is shown on top of the bar pairs as ‘ns’ not significant, ‘*,**,***’ significant with p-values < 0.05, 0.01, 0.001, resp.
+          It shows no statistically significant differences between the three variants across most of the regions.
         </p>
       </div>
     </div>
   </div>
-</section>
 
-<!-- Comparison Across Tasks -->
-<section class="section" id="comparison-across-tasks">
-  <div class="container is-max-desktop content">
-    <h2 class="title is-3">Comparison Across Tasks</h2>
+  <br><br>
 
-    <div class="columns is-centered">
+  <div class="columns is-centered">
       <div class="column content">
         <figure class="has-text-centered">
           <img src="./static/images/Picture4.png" alt="Cross-task comparison across visual ROIs" class="interpolation-image">
         </figure>
         <p class="has-text-justified">
-          <strong>Insight:</strong> Comparing <code>FlowNetC</code>, <code>DepthAnything-S</code>, <code>PSPNet-ResNet50</code>, <code>ResNet50</code>, and <code>SlowFast ResNet50</code> highlights strong encoding in early visual areas for motion/spatiotemporal representations (such as <code>SlowFast ResNet50</code> and <code>FlowNetC</code>), while depth and spatiotemporal/semantic models show elevated alignment in higher-level regions like EBA and LOC[cite: 4].
+          <strong>Comparison Across Tasks.</strong>
+          Combined results of the best model in each of the five tasks on average across the nine regions of interest in the visual regions from the Mini-Algonauts dataset.
+          Statistical significance is shown on top of bar pairs as ‘ns’ not significant, ‘*,**,***’ significant with p-values < 0.05, 0.01, 0.001, resp.
+          Depth estimation performs strongly in late visual regions (LOC–PPA) where optical flow is weakest, object recognition outperforms segmentation using the same ResNet-50 backbone, and SlowFast achieves the highest performance across all regions except PPA.
         </p>
       </div>
     </div>
   </div>
-</section>
 
+  
+</section>
 
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
@@ -363,6 +369,17 @@
       author={Gamal, Mai and Rashad, Mohamed and Ehab, Eman and Eldawlatly, Seif and Siam, Mennatullah},
       journal={arXiv preprint arXiv:2402.12519},
       year={2024}
+    }
+
+@article{gamal2026pixel,
+      title={Pixel-level understanding of a world in motion within a neural encoding framework},
+      author={Gamal, Mai and Rashad, Mohamed and Ehab, Eman and Eldawlatly, Seif and Siam, Mennatullah},
+      journal={Scientific Reports},
+      volume={16},
+      number={1},
+      pages={12188},
+      year={2026},
+      doi={10.1038/s41598-025-34141-w}
     }
     </code></pre>
   </div>
