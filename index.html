@@ -173,6 +173,15 @@
             each one of them standalone or no connectivity priors. It also shows the necessity
             for encoding dynamics to fully benefit from such connectivity priors.</p>
 
+          <p>Extending this neural encoding framework to pixel-level understanding of a world in motion, we investigate pixel-level understanding models that predict optical flow, depth, and semantic segmentation.
+          We use this to study class-agnostic vs. class-aware tasks within a neural encoding framework. 
+          Our results show that optical flow models tend to predict the voxels’ responses of early-to-mid visual cortex regions better than high-level cortical regions. 
+          On the other hand, depth estimation performs well across all the regions, indicating that its learned representations encode high-level cues 
+          such as the notion of an object or face, despite not necessarily being trained with high-level semantics. 
+          Additionally, we show that image-level understanding models surpass pixel-level ones with the same backbone across most of the regions. 
+          Finally, we show that class-aware models tend to behave better in later cortical regions than class-agnostic ones, 
+          except for the latest depth estimation foundation model, which showed the intermediate representations performing well in these regions.<p>
+
           
 
 
@@ -339,7 +348,6 @@
         </p>
       </div>
     </div>
-  </div>
 
   <br><br>
 
