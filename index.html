@@ -289,58 +289,66 @@
 </div>
 </section>
 
-<!-- Pixel-Level Understanding Companion Study (Poster Figures) -->
+<!-- Pixel-level Understanding -->
 <section class="section" id="pixel-level-understanding">
   <div class="container is-max-desktop content">
-    <h2 class="title is-3">Pixel-Level Understanding of a World in Motion</h2>
+    <h2 class="title is-3">Pixel-level Understanding</h2>
     <p class="has-text-justified">
-      Companion findings presented alongside our dynamics-based neural encoding work on the poster, examining how pixel-level dense prediction models—optical flow, monocular depth, and semantic segmentation—align with fMRI responses across visual cortex ROIs (V1–V4, LOC, EBA, FFA, STS, and PPA):
-    </p>
-    <ul>
-      <li><strong>Optical flow architectures (Picture 1):</strong> Convolutional optical flow models (<code>FlowNetC</code> and <code>FlowNetS</code>) achieve higher regression scores than <code>FlowFormer</code> across early and mid-level visual areas (V1–V4, LOC, and EBA), with statistically significant differences in several of these regions.</li>
-      <li><strong>Monocular depth model scale (Picture 2):</strong> Across <code>Depth Anything-S</code>, <code>Depth Anything-B</code>, and <code>Depth Anything-L</code>, ROI regression scores remain closely comparable across model sizes, peaking in higher-level visual areas such as EBA and LOC.</li>
-      <li><strong>Semantic segmentation backbone depth (Picture 3):</strong> Across <code>PSPNet-ResNet18</code>, <code>PSPNet-ResNet50</code>, and <code>PSPNet-ResNet101</code>, encoding performance stays consistent across backbones across most visual ROIs, with subtle differences in V2/V3.</li>
-      <li><strong>Cross-task comparison (Picture 4):</strong> Comparing <code>FlowNetC</code>, <code>DepthAnything-S</code>, <code>PSPNet-ResNet50</code>, <code>ResNet50</code>, and <code>SlowFast ResNet50</code> shows strong encoding in early visual areas for motion/spatiotemporal representations (such as <code>SlowFast ResNet50</code> and <code>FlowNetC</code>) alongside elevated responses for depth and spatiotemporal/semantic models in higher-level regions like EBA and LOC.</li>
-    </ul>
-    <p class="is-size-6">
-      <strong>Paper:</strong> <a href="https://www.nature.com/articles/s41598-025-34141-w">Pixel-level understanding of a world in motion within a neural encoding framework</a> (<em>Scientific Reports</em>, DOI: <code>10.1038/s41598-025-34141-w</code>).
+      Companion findings from our joint poster on <a href="https://www.nature.com/articles/s41598-025-34141-w">Pixel-level understanding of a world in motion within a neural encoding framework</a> (DOI: <code>10.1038/s41598-025-34141-w</code>), evaluating dense pixel-level models across visual cortex ROIs (V1–V4, LOC, EBA, FFA, STS, and PPA)[cite: 3, 5, 6]:
     </p>
 
-    <div class="columns is-multiline mt-4">
-      <div class="column is-half">
+    <div class="columns is-centered">
+      <div class="column content">
         <figure class="has-text-centered">
           <img src="./static/images/Picture1.png" alt="Optical flow regression scores across visual ROIs" class="interpolation-image">
-          <figcaption class="mt-2 is-size-6 has-text-justified">
-            <strong>Picture 1:</strong> Regression scores across visual cortex ROIs comparing optical flow models (<code>FlowNetC</code>, <code>FlowNetS</code>, and <code>FlowFormer</code>).
-          </figcaption>
         </figure>
+        <p class="has-text-justified">
+          <strong>Insight:</strong> Convolutional optical flow models (<code>FlowNetC</code> and <code>FlowNetS</code>) achieve higher regression scores than <code>FlowFormer</code> across early and mid-level visual areas (V1–V4, LOC, and EBA), with statistically significant differences across several ROIs[cite: 3].
+        </p>
       </div>
+    </div>
 
-      <div class="column is-half">
+    <br><br>
+
+    <div class="columns is-centered">
+      <div class="column content">
         <figure class="has-text-centered">
           <img src="./static/images/Picture2.png" alt="Depth Anything model variants across visual ROIs" class="interpolation-image">
-          <figcaption class="mt-2 is-size-6 has-text-justified">
-            <strong>Picture 2:</strong> Regression scores across visual cortex ROIs for depth estimation variants (<code>Depth Anything-S</code>, <code>Depth Anything-B</code>, and <code>Depth Anything-L</code>).
-          </figcaption>
         </figure>
+        <p class="has-text-justified">
+          <strong>Insight:</strong> Across <code>Depth Anything-S</code>, <code>Depth Anything-B</code>, and <code>Depth Anything-L</code>, encoding performance remains closely comparable across model scales, reaching its highest levels in higher-level regions such as EBA and LOC[cite: 6].
+        </p>
       </div>
+    </div>
 
-      <div class="column is-half">
+    <br><br>
+
+    <div class="columns is-centered">
+      <div class="column content">
         <figure class="has-text-centered">
           <img src="./static/images/Picture3.png" alt="PSPNet backbone variants across visual ROIs" class="interpolation-image">
-          <figcaption class="mt-2 is-size-6 has-text-justified">
-            <strong>Picture 3:</strong> Regression scores across visual cortex ROIs for semantic segmentation models (<code>PSPNet-ResNet18</code>, <code>PSPNet-ResNet50</code>, and <code>PSPNet-ResNet101</code>).
-          </figcaption>
         </figure>
+        <p class="has-text-justified">
+          <strong>Insight:</strong> Semantic segmentation models with <code>PSPNet-ResNet18</code>, <code>PSPNet-ResNet50</code>, and <code>PSPNet-ResNet101</code> backbones show consistent regression scores across most visual ROIs, with localized differences in V2/V3[cite: 5].
+        </p>
       </div>
+    </div>
+  </div>
+</section>
 
-      <div class="column is-half">
+<!-- Comparison Across Tasks -->
+<section class="section" id="comparison-across-tasks">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3">Comparison Across Tasks</h2>
+
+    <div class="columns is-centered">
+      <div class="column content">
         <figure class="has-text-centered">
           <img src="./static/images/Picture4.png" alt="Cross-task comparison across visual ROIs" class="interpolation-image">
-          <figcaption class="mt-2 is-size-6 has-text-justified">
-            <strong>Picture 4:</strong> ROI regression comparison across <code>FlowNetC</code>, <code>DepthAnything-S</code>, <code>PSPNet-ResNet50</code>, <code>ResNet50</code>, and <code>SlowFast ResNet50</code>.
-          </figcaption>
         </figure>
+        <p class="has-text-justified">
+          <strong>Insight:</strong> Comparing <code>FlowNetC</code>, <code>DepthAnything-S</code>, <code>PSPNet-ResNet50</code>, <code>ResNet50</code>, and <code>SlowFast ResNet50</code> highlights strong encoding in early visual areas for motion/spatiotemporal representations (such as <code>SlowFast ResNet50</code> and <code>FlowNetC</code>), while depth and spatiotemporal/semantic models show elevated alignment in higher-level regions like EBA and LOC[cite: 4].
+        </p>
       </div>
     </div>
   </div>
